@@ -1,0 +1,10 @@
+" some general configuration options
+set number
+set relativenumber
+set clipboard=unnamedplus
+set notimeout
+
+" install some plugins
+Plug 'tpope/vim-commentary'
+Plug 'tpope/vim-surround'
+Plug 'echasnovski/mini.ai'
