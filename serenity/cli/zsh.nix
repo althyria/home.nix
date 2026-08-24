@@ -43,6 +43,8 @@
 
     # Content to be added to .zshrc
     initContent = /* sh */ ''
+	      export PATH=$HOME/.local/bin:$PATH
+
         # only run in wezterm terminal emulator
         if [[ -n "$WEZTERM_PANE" ]]; then
           source "$WEZTERM_SHELL_INTEGRATION" 2>/dev/null
