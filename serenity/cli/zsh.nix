@@ -85,6 +85,7 @@
       la = "ls -a";
       ll = "ls -l";
       tp = "trash-put";
+      wc = "ssh -t hermod 'tmux new -A -s weechat'";
       wl = "wezterm cli list";
       gn = "xset dpms force off";
 
