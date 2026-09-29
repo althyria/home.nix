@@ -18,5 +18,7 @@
     # Miscellanious
     firefox
     gimp
+    zathura
+    mpv
   ];
 }
