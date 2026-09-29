@@ -7,7 +7,7 @@
       user = {
         name = "althyria";
         email = "jasmine@althyria.dev";
-        signingkey = "/home/serenity/.ssh.serenity-verify_sk.pub";
+        signingkey = "/home/serenity/.ssh/serenity-verify_sk.pub";
       };
       gpg.format = "ssh";
       commit.gpgsign = "true";
