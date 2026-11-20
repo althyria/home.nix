@@ -19,6 +19,7 @@
     firefox
     gimp
     zathura
+    orca-slicer
     mpv
   ];
 }
