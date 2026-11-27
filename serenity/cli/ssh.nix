@@ -8,55 +8,62 @@
       # Physical Machines
       #
 
-      "bifrost" = {
-        hostname = "bifrost.home.arpa";
-        user = "serenity";
+      "dns1" = {
+        hostname = "dns1.home.arpa";
+        user = "admin";
         identityFile = "/home/serenity/.ssh/serenity_sk";
       }; # pi-hole
 
-      "nordri" = {
-        hostname = "nordri.home.arpa";
+      "kanto" = {
+        hostname = "kanto.home.arpa";
         user = "root";
         identityFile = "/home/serenity/.ssh/serenity_sk";
       }; # proxmox
 
       #
-      # Virtual Machines
+      # Towns
       #
 
-      "naglfar" = {
-        hostname = "naglfar.home.arpa";
+      "palette" = {
+        hostname = "palette.home.arpa";
+        user = "serenity";
+        identityFile = "/home/serenity/.ssh/serenity_sk";
+      };
+
+      "celadon" = {
+        hostname = "celadon.home.arpa";
         user = "serenity";
         identityFile = "/home/serenity/.ssh/serenity_sk";
       }; # multimedia stack
 
+      "vermilion" = {
+        hostname = "vermilion.home.arpa";
+        user = "serenity";
+        identityFile = "/home/serenity/.ssh/serenity_sk";
+      }; # traefik + authelia + crowdsec
+
+
+      "lavender" = {
+        hostname = "lavender.home.arpa";
+        user = "serenity";
+        identityFile = "/home/serenity/.ssh/serenity_sk";
+      };
+
       #
-      # LXC Containers
+      # Routes
       #
 
-      "skuld" = {
-        hostname = "skuld.home.arpa";
+      "route1" = {
+        hostname = "route1.home.arpa";
         user = "serenity";
         identityFile = "/home/serenity/.ssh/serenity_sk";
       }; # personal website
 
-      "hermod" = {
-        hostname = "hermod.home.arpa";
+      "route2" = {
+        hostname = "route2.home.arpa";
         user = "serenity";
         identityFile = "/home/serenity/.ssh/serenity_sk";
       }; # persistent irc
-
-      "midgard" = {
-        hostname = "midgard.home.arpa";
-        user = "root";
-        identityFile = "/home/serenity/.ssh/serenity_sk";
-      }; # minecraft
-
-      "heimdall" = {
-        hostname = "heimdall.home.arpa";
-        user = "serenity";
-        identityFile = "/home/serenity/.ssh/serenity_sk";
-      }; # traefik + authelia + crowdsec
 
       #
       # Repositories
