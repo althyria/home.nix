@@ -46,15 +46,16 @@
         identityFile = "/home/serenity/.ssh/serenity_sk";
       }; # traefik + authelia + crowdsec
 
+      "saffron" = {
+        hostname = "saffron.home.arpa";
+        user = "serenity";
+        identityFile = "/home/serenity/.ssh/serenity_sk";
+      }; # opengist + forgejo
+
       #
       # Routes
       #
 
-      "route1" = {
-        hostname = "route1.home.arpa";
-        user = "serenity";
-        identityFile = "/home/serenity/.ssh/serenity_sk";
-      }; # opengist
 
       #
       # Repositories
