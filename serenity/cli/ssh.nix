@@ -14,21 +14,25 @@
         identityFile = "/home/serenity/.ssh/serenity_sk";
       }; # pi-hole
 
-      "kanto" = {
+      #
+      # Regions
+      #
+
+      "kanto-root" = {
         hostname = "kanto.home.arpa";
         user = "root";
         identityFile = "/home/serenity/.ssh/serenity_sk";
-      }; # proxmox
+      }; # pve1
+
+      "kanto-serenity" = {
+        hostname = "kanto.home.arpa";
+        user = "serenity";
+        identityFile = "/home/serenity/.ssh/serenity_sk";
+      };
 
       #
       # Towns
       #
-
-      "palette" = {
-        hostname = "palette.home.arpa";
-        user = "serenity";
-        identityFile = "/home/serenity/.ssh/serenity_sk";
-      };
 
       "celadon" = {
         hostname = "celadon.home.arpa";
@@ -42,13 +46,6 @@
         identityFile = "/home/serenity/.ssh/serenity_sk";
       }; # traefik + authelia + crowdsec
 
-
-      "lavender" = {
-        hostname = "lavender.home.arpa";
-        user = "serenity";
-        identityFile = "/home/serenity/.ssh/serenity_sk";
-      };
-
       #
       # Routes
       #
@@ -57,13 +54,7 @@
         hostname = "route1.home.arpa";
         user = "serenity";
         identityFile = "/home/serenity/.ssh/serenity_sk";
-      }; # personal website
-
-      "route2" = {
-        hostname = "route2.home.arpa";
-        user = "serenity";
-        identityFile = "/home/serenity/.ssh/serenity_sk";
-      }; # persistent irc
+      }; # opengist
 
       #
       # Repositories
