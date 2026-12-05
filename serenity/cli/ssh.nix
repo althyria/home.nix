@@ -56,6 +56,17 @@
       # Routes
       #
 
+      "route1" = {
+        hostname = "route1.home.arpa";
+        user = "serenity";
+        identityFile = "/home/serenity/.ssh/serenity_sk";
+      }; # opencloud
+
+      "route2" = {
+        hostname = "route2.home.arpa";
+        user = "serenity";
+        identityFile = "/home/serenity/.ssh/serenity_sk";
+      }; # immich
 
       #
       # Repositories
