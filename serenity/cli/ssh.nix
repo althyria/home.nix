@@ -86,6 +86,13 @@
         forwardAgent = true;
       }; # vaultwarden
 
+      "route4" = {
+        hostname = "route4.home.arpa";
+        user = "serenity";
+        identityFile = "/home/serenity/.ssh/serenity_sk";
+        forwardAgent = true;
+      }; # borg
+
       #
       # Repositories
       #
