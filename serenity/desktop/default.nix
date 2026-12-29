@@ -1,6 +1,7 @@
 {inputs, ...}: {
   imports = [
     ./dunst.nix
+    ./fonts.nix
     ./picom.nix
   ];
 
