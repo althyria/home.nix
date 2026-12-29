@@ -4,14 +4,20 @@
     enableDefaultConfig = false;
     
     settings = {
+      # Unlock a key once per login, the agent holds it from then on.
+      "*".addKeysToAgent = "yes";
+
+      # We only forward our agent to NixOS hosts, where sudo asks it for a YubiKey touch.
+
       #
       # Physical Machines
       #
 
       "dns1" = {
         hostname = "dns1.home.arpa";
-        user = "admin";
+        user = "serenity";
         identityFile = "/home/serenity/.ssh/serenity_sk";
+        forwardAgent = true;
       }; # pi-hole
 
       #
@@ -38,18 +44,21 @@
         hostname = "celadon.home.arpa";
         user = "serenity";
         identityFile = "/home/serenity/.ssh/serenity_sk";
+        forwardAgent = true;
       }; # multimedia stack
 
       "vermilion" = {
         hostname = "vermilion.home.arpa";
         user = "serenity";
         identityFile = "/home/serenity/.ssh/serenity_sk";
+        forwardAgent = true;
       }; # traefik + authelia + crowdsec
 
       "saffron" = {
         hostname = "saffron.home.arpa";
         user = "serenity";
         identityFile = "/home/serenity/.ssh/serenity_sk";
+        forwardAgent = true;
       }; # opengist + forgejo
 
       #
@@ -60,17 +69,33 @@
         hostname = "route1.home.arpa";
         user = "serenity";
         identityFile = "/home/serenity/.ssh/serenity_sk";
+        forwardAgent = true;
       }; # opencloud
 
       "route2" = {
         hostname = "route2.home.arpa";
         user = "serenity";
         identityFile = "/home/serenity/.ssh/serenity_sk";
+        forwardAgent = true;
       }; # immich
+
+      "route3" = {
+        hostname = "route3.home.arpa";
+        user = "serenity";
+        identityFile = "/home/serenity/.ssh/serenity_sk";
+        forwardAgent = true;
+      }; # vaultwarden
 
       #
       # Repositories
       #
+
+      # git.0x3b.sh leads to Traefik, so SSH goes to saffron itself.
+      "forgejo" = {
+        hostname = "saffron.home.arpa";
+        user = "forgejo";
+        identityFile = "/home/serenity/.ssh/serenity_sk";
+      };
 
       "althyria-github" = {
         hostname = "github.com";
