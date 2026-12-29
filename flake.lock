@@ -328,11 +328,11 @@
     },
     "nixpkgs_5": {
       "locked": {
-        "lastModified": 1772082373,
-        "narHash": "sha256-wySf8a6hvuqgFdwvvzPPTARBCMLDz7WFAufGkllD1M4=",
+        "lastModified": 1797493581,
+        "narHash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "26eaeac4e409d7b5a6bf6f90a2a2dc223c78d915",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
         "type": "github"
       },
       "original": {
@@ -525,11 +525,11 @@
         "wezterm": "wezterm"
       },
       "locked": {
-        "lastModified": 1779103781,
-        "narHash": "sha256-aD9SpXlckEGHVqgFyf3PRqz9Bvy+0Bfd7+b9CURv++A=",
+        "lastModified": 1798335548,
+        "narHash": "sha256-CgwqzQpYpfuLymtHdfEm3cIsk7R6jiOitN0INt9rokw=",
         "owner": "althyria",
         "repo": "wezterm-config",
-        "rev": "8b7f46f72accbf412c353af0e54ebd1dc09d2225",
+        "rev": "1f2942818f8a8b60d3235ac150d76dbd6728e069",
         "type": "github"
       },
       "original": {
@@ -548,11 +548,11 @@
         "nixpkgs": "nixpkgs_7"
       },
       "locked": {
-        "lastModified": 1789625786,
-        "narHash": "sha256-vxHhw6snaTLEJxqFzHqyU/uMIqJLBTWuM6+zCotrOtk=",
+        "lastModified": 1797851640,
+        "narHash": "sha256-OFe6WeplfTjUpawXPVS3kMGgpYey0OEhsWoBzJlAePY=",
         "owner": "althyria",
         "repo": "xmonad-config",
-        "rev": "079d4560d85044842aa4f80b533171aca45274f2",
+        "rev": "d2d0f992d23eae2a8c4b999a0b6d408665201bef",
         "type": "github"
       },
       "original": {
