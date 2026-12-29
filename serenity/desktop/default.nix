@@ -1,5 +1,6 @@
 {inputs, ...}: {
   imports = [
+    ./dunst.nix
     ./picom.nix
   ];
 
