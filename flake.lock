@@ -548,11 +548,11 @@
         "nixpkgs": "nixpkgs_7"
       },
       "locked": {
-        "lastModified": 1797851640,
-        "narHash": "sha256-OFe6WeplfTjUpawXPVS3kMGgpYey0OEhsWoBzJlAePY=",
+        "lastModified": 1798540575,
+        "narHash": "sha256-cO++Np4vRXWxfwk43aQw5TLlua6+VJ1I16vmSCLCrHE=",
         "owner": "althyria",
         "repo": "xmonad-config",
-        "rev": "d2d0f992d23eae2a8c4b999a0b6d408665201bef",
+        "rev": "3298c75334396b5a6d3ac5f2fafa9f0a4c0f2ca4",
         "type": "github"
       },
       "original": {
