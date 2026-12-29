@@ -1,27 +1,30 @@
-{ pkgs, ... }: {
-  # Install some applications for managing mpd
+{pkgs, ...}: {
   home.packages = with pkgs; [
+    mpd
     mpc
     ncmpcpp
   ];
 
-  # Setup our mpd client service
-  services.mpd = {
-    enable = true;
-    musicDirectory = "nfs://naglfar.home.arpa/srv/multimedia/library/music";
-    dbFile = null;
-    extraConfig = ''
-      database {
-        plugin "proxy"
-        host "naglfar.home.arpa"
-        port "6600"
-      }
+  # We have no systemd for services.mpd, so .xinitrc starts it.
+  # celadon scans the library, we fetch its database and play the files over NFS.
+  xdg.configFile."mpd/mpd.conf".text = ''
+    bind_to_address "127.0.0.1"
+    music_directory "nfs://celadon.home.arpa/srv/multimedia/library/music"
+    playlist_directory "~/.local/share/mpd/playlists"
+    state_file "~/.local/share/mpd/state"
 
-      audio_output {
-        type "pipewire"
-        name "pipewire server"
-        server "127.0.0.1" # MPD must connect to the local sound server
-      }
-    '';
-  };
+    database {
+      plugin "proxy"
+      host "celadon.home.arpa"
+      port "6600"
+    }
+
+    audio_output {
+      type "pipewire"
+      name "pipewire"
+    }
+  '';
+
+  # MPD doesn't create its own directories.
+  xdg.dataFile."mpd/playlists/.keep".text = "";
 }
