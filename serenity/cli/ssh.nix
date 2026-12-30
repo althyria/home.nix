@@ -110,6 +110,12 @@
         identityFile = "/home/serenity/.ssh/serenity_sk";
       };
 
+      "althyria-codeberg" = {
+        hostname = "codeberg.org";
+        user = "git";
+        identityFile = "/home/serenity/.ssh/serenity_sk";
+      };
+
       #
       # Miscellaneous
       #
